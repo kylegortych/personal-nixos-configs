@@ -103,6 +103,36 @@ Based on NixOS file system
 
 ---
 
+## Repo Structure
+
+```text
+nixos-config/
+├── flake.nix
+├── flake.lock
+├── hosts/
+│   ├── laptop/
+│   │   └── configuration.nix
+│   └── mini-pc/
+│       └── configuration.nix
+└─ modules/
+   ├── chrome.nix
+   ├── clam.nix
+   ├── doom.nix
+   ├── fish.nix
+   ├── fonts.nix
+   ├── journald.nix
+   ├── librewolf.nix
+   ├── logrotate.nix
+   ├── neovim.nix
+   ├── networking.nix
+   ├── sddmTheme.nix
+   ├── starship.nix
+   ├── wezterm.nix
+   └── yazi.nix
+```
+
+---
+
 ## Git Actions
 
 <details>
