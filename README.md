@@ -282,3 +282,5 @@ jobs:
 --- 
 
 :mailbox: How to reach me kyle.gortych.dev@gmail.com
+
+</div>
