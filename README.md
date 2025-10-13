@@ -1,6 +1,6 @@
 <div align="right">
  
-![main](https://github.com/kylegortych/dotfiles/actions/workflows/main.yml/badge.svg) 
+![main](https://github.com/kylegortych/personal-nixos-configs/actions/workflows/main.yml/badge.svg) 
 
 </div>
 
